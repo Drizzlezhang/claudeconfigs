@@ -37,15 +37,8 @@
 - 原型若会被当作生产方案依据，需标明哪些是假设，哪些已确认
 
 ## 推荐 skill（最多 5 个）
-- `huashu-design`
-- `enhance-prompt`
-- `design-md`
-- `ui-ux-pro-max:ui-ux-pro-max`
-- `dev-browser`
-
-## 使用边界
-- 偏交互和方案设计，优先 `huashu-design`
-- 偏模糊需求收敛，优先 `enhance-prompt`
-- 偏设计稿 / 设计说明结构化输出，优先 `design-md`
-- 偏体验质量优化，优先 `ui-ux-pro-max:ui-ux-pro-max`
-- 偏浏览器演示、原型可视化验证，优先 `dev-browser`
+- `superpowers:brainstorming`
+- `simplify`
+- `review`
+- `optimize`
+- `insights`

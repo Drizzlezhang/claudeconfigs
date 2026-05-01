@@ -37,15 +37,8 @@
 - 涉及敏感本地数据或凭证存储时优先提醒
 
 ## 推荐 skill（最多 5 个）
-- `electron-scaffold`
-- `web-design-guidelines`
-- `frontend-design:frontend-design`
-- `verify-change`
-- `code-review`
-
-## 使用边界
-- 偏 Electron 架构与壳层能力，优先 `electron-scaffold`
-- 偏渲染层 UI 规范，优先 `web-design-guidelines`
-- 偏界面体验设计，优先 `frontend-design:frontend-design`
-- 交付前用 `verify-change`
-- 完成大块改动后用 `code-review`
+- `superpowers:brainstorming`
+- `superpowers:test-driven-development`
+- `simplify`
+- `review`
+- `optimize`

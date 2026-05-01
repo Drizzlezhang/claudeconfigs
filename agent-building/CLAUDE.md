@@ -40,14 +40,7 @@
 
 ## 推荐 skill（最多 5 个）
 - `claude-api`
-- `mcp-builder`
-- `agent-sdk-dev:new-sdk-app`
-- `context-engineering`
-- `write-a-skill`
-
-## 使用边界
-- 偏 Anthropic SDK / Claude API，优先 `claude-api`
-- 偏 MCP Server 设计与实现，优先 `mcp-builder`
-- 偏 Agent SDK 新项目，优先 `agent-sdk-dev:new-sdk-app`
-- 偏提示词、上下文装配、信息组织，优先 `context-engineering`
-- 偏 skill 新建与修改，优先 `write-a-skill`
+- `superpowers:writing-skills`
+- `codex:setup`
+- `optimize`
+- `superpowers:test-driven-development`

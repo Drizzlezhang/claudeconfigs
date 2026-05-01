@@ -11,6 +11,9 @@
 - Agent / MCP / Claude API / Skill 构建
 - Claude Code / MacBook 配置优化
 - 工程阅读与技术调研
+- CLI 项目
+- 脚本与爬虫项目
+- 辅助部署项目
 
 默认先判断任务属于哪个域；无法归类时，先按通用工程任务处理。
 

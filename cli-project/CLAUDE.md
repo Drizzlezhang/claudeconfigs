@@ -37,15 +37,8 @@
 - 涉及 shell 执行或外部命令拼接时优先注意注入风险
 
 ## 推荐 skill（最多 5 个）
-- `api-and-interface-design`
-- `verify-change`
-- `code-review`
-- `documentation-and-adrs`
-- `context-engineering`
-
-## 使用边界
-- 参数与命令接口设计优先 `api-and-interface-design`
-- 交付前统一 `verify-change`
-- 大块改动完成后用 `code-review`
-- 需要沉淀命令约定时用 `documentation-and-adrs`
-- CLI 带 agent 化上下文时再用 `context-engineering`
+- `superpowers:systematic-debugging`
+- `review`
+- `optimize`
+- `simplify`
+- `superpowers:test-driven-development`

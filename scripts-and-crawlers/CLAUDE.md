@@ -37,15 +37,8 @@
 - 可能写入大量文件或覆盖结果目录时先说明
 
 ## 推荐 skill（最多 5 个）
-- `verify-change`
-- `code-review`
-- `documentation-and-adrs`
-- `context-engineering`
-- `scope-task`
-
-## 使用边界
-- 不确定任务边界是否合法或授权是否充分时先 `scope-task`
-- 交付前用 `verify-change`
-- 大块改动后用 `code-review`
-- 需要沉淀运行与恢复说明时用 `documentation-and-adrs`
-- 复杂脚本编排或 agent 化流程再用 `context-engineering`
+- `review`
+- `superpowers:test-driven-development`
+- `superpowers:systematic-debugging`
+- `simplify`
+- `optimize`

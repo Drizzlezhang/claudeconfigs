@@ -38,15 +38,8 @@
 - 改动设计系统、主题、手势、动画库前先说明回归面
 
 ## 推荐 skill（最多 5 个）
-- `react-native-best-practices`
-- `upgrading-react-native`
-- `react-native-brownfield-migration`
-- `material-3`
-- `verify-change`
-
-## 使用边界
-- 常规 RN 开发优先 `react-native-best-practices`
-- 升级问题优先 `upgrading-react-native`
-- 混合接入 / 渐进迁移优先 `react-native-brownfield-migration`
-- 偏设计体系落地时优先 `material-3`
-- 交付前统一 `verify-change`
+- `review`
+- `optimize`
+- `superpowers:test-driven-development`
+- `superpowers:systematic-debugging`
+- `simplify`

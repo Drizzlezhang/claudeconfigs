@@ -37,15 +37,8 @@
 - 若涉及共享配置、权限、发布链路，需额外标记为高风险阅读区域
 
 ## 推荐 skill（最多 5 个）
-- `repo-intake`
-- `scope-task`
+- `claude-mem:smart-explore`
+- `claude-mem:timeline-report`
+- `review`
 - `plan-task`
-- `documentation-and-adrs`
 - `finish-branch`
-
-## 使用边界
-- 初次进入陌生工程优先 `repo-intake`
-- 边界不清时用 `scope-task`
-- 需要进入实现前再用 `plan-task`
-- 需要沉淀阅读结论时用 `documentation-and-adrs`
-- 需要收尾建议时用 `finish-branch`

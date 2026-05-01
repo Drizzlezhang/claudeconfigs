@@ -41,15 +41,8 @@
 - 改动埋点、实验逻辑、权限展示前先确认边界
 
 ## 推荐 skill（最多 5 个）
-- `web-design-guidelines`
-- `frontend-design:frontend-design`
-- `react-components`
-- `ui-ux-pro-max:ui-ux-pro-max`
-- `code-review`
-
-## 使用边界
-- 偏实现规范与交付质量时，优先 `web-design-guidelines`
-- 偏界面设计和视觉方案时，优先 `frontend-design:frontend-design`
-- 偏组件拆分与复用时，优先 `react-components`
-- 偏高保真体验优化时，优先 `ui-ux-pro-max:ui-ux-pro-max`
-- 完成大块改动后，再用 `code-review`
+- `superpowers:test-driven-development`
+- `superpowers:brainstorming`
+- `simplify`
+- `optimize`
+- `review`

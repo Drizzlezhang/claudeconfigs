@@ -38,15 +38,8 @@
 - 可能触发不可逆部署动作时先确认
 
 ## 推荐 skill（最多 5 个）
-- `verify-change`
-- `documentation-and-adrs`
-- `code-review`
+- `security-review`
 - `update-config`
-- `shipping-and-launch`
-
-## 使用边界
-- 交付前统一 `verify-change`
-- 需要沉淀流程与回滚说明时用 `documentation-and-adrs`
-- 大块改动后用 `code-review`
-- 改配置时用 `update-config`
-- 临近上线与发布准备时用 `shipping-and-launch`
+- `review`
+- `superpowers:verification-before-completion`
+- `superpowers:systematic-debugging`

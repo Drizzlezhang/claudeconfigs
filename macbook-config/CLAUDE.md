@@ -42,12 +42,5 @@
 - `update-config`
 - `keybindings-help`
 - `statusline`
-- `documentation-and-adrs`
+- `claude-hud:setup`
 - `team-onboarding`
-
-## 使用边界
-- 改 `settings.json`、permissions、env、hooks，优先 `update-config`
-- 改快捷键，优先 `keybindings-help`
-- 改状态栏，优先 `statusline`
-- 需要沉淀规范说明，优先 `documentation-and-adrs`
-- 需要给团队复用配置说明，优先 `team-onboarding`

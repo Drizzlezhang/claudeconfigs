@@ -39,15 +39,8 @@
 - 涉及兼容性变更前先明确是否真需要兼容层
 
 ## 推荐 skill（最多 5 个）
-- `api-and-interface-design`
 - `security-review`
-- `documentation-and-adrs`
-- `code-review`
-- `verify-change`
-
-## 使用边界
-- 偏接口和边界设计，优先 `api-and-interface-design`
-- 偏安全面检查，优先 `security-review`
-- 偏需要沉淀决策说明，优先 `documentation-and-adrs`
-- 大块改动完成后用 `code-review`
-- 交付前统一用 `verify-change`
+- `review`
+- `superpowers:test-driven-development`
+- `superpowers:systematic-debugging`
+- `optimize`
