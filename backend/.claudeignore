@@ -1,0 +1,13 @@
+node_modules/
+.git/
+dist/
+build/
+coverage/
+*.log
+.env
+.env.*
+secrets/
+tmp/
+dumps/
+*.sqlite
+.DS_Store
